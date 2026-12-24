@@ -7,3 +7,8 @@
 - Create a new database.
 - Create a program to send inserts.
 6. Product Roadmap 
+
+- The website is Deal Room.
+- The email they were using is mbdeir@helennow.com.
+- The name of the project is Mears.
+- 
