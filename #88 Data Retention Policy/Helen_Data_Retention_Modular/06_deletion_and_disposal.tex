@@ -1,0 +1,39 @@
+\section{Deletion and Disposal}\label{deletion-and-disposal}
+
+Engineering executes technical disposal; designated record owners
+confirm authorization and scope. Before deleting data, responsible
+personnel must check the retention trigger, legal holds, contractual
+requirements, and approved exceptions. Data subject to an active legal
+hold must not be deleted. Use automated expiration where technically
+feasible; implementation status must be verified and documented.
+
+Deletion applies to all applicable active systems and copies described
+in the architecture and retention register, including service providers,
+employee devices, exports, collaboration systems, and derived storage.
+Archiving or moving records to a recycle bin is not completed disposal.
+Recovery copies may remain until approved backup expiry under the
+safeguards below.
+
+Procedures must distinguish \textbf{record-level deletion} from
+\textbf{tenant-level deletion}. Both require appropriate authorization,
+verification of affected systems, and safeguards against altering
+another tenant\textquotesingle s data, particularly in shared downstream
+environments.
+
+Use disposal methods appropriate to the storage technology and
+sensitivity of the data, including secure logical deletion, media
+sanitization, or validated cryptographic erasure. For managed cloud
+services, documented provider lifecycle and sanitization controls may be
+used where suitable. Paper records must be securely destroyed. Removing
+names or substituting system-generated IDs does not, by itself,
+establish anonymization.
+
+Record the category, affected systems, tenant or deletion scope where
+appropriate, trigger, authorization, execution and verification dates,
+method, owner, outcome, and exception. Evidence must not recreate
+deleted content. Assign failed or incomplete deletions to an owner,
+assess impact, track remediation, and escalate unresolved issues to the
+policy owner. Review overdue records and failed deletion jobs
+\textbf{monthly} as specified under Security and Oversight.
+
+\Needspace{5\baselineskip}

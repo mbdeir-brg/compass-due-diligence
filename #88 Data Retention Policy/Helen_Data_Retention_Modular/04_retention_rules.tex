@@ -1,0 +1,62 @@
+\section{Retention Rules}\label{retention-rules}
+
+\Needspace{5\baselineskip}
+\subsection{Database-per-Tenant Architecture and Data
+Retention}\label{database-per-tenant-architecture-and-data-retention}
+
+Helen employs a \textbf{database-per-tenant architecture}, as illustrated
+in Figure~\ref{fig:database-per-tenant}, in which each tenant has a
+dedicated primary Online Transaction Processing (OLTP) database and a
+corresponding staging database.
+
+Data from primary OLTP databases is periodically transferred to Online
+Analytical Processing (OLAP) environments, data lakes, and backup storage
+under operational processes.
+
+Analytical, storage, or recovery infrastructure may contain data from
+multiple tenants; tenant separation in the primary database does not
+alone establish isolation in downstream systems.
+
+\begin{figure}[htbp]
+    \centering
+    \IfFileExists{Database_Per_Tenant_Architecture.png}{%
+    \includegraphics[width=\textwidth,keepaspectratio]{Database_Per_Tenant_Architecture.png}%
+    }{\fbox{\parbox{0.88\textwidth}{\centering Architecture diagram not supplied.\\ Place Database\_Per\_Tenant\_Architecture.png in this folder.}}}
+    \caption{Helen's database-per-tenant architecture}
+    \label{fig:database-per-tenant}
+\end{figure}
+
+The proposed retention and disposal requirements apply to tenant data
+and associated copies throughout this architecture, including replicas,
+exports, indexes, and caches. Tenant-specific operations must not alter
+another tenant\textquotesingle s information. Backup-specific
+limitations and controls are addressed under \textbf{Backups and
+Recovery}.
+
+\Needspace{5\baselineskip}
+\subsection{Retention Register}\label{retention-register}
+
+Each record category must have an approved owner, purpose, systems and
+providers, legal or contractual basis where applicable, retention
+trigger, period, disposal method, verification method, and exceptions.
+Copying, exporting, migrating, or restoring a record does not restart
+its original retention period.
+
+Retain only information necessary for a documented purpose. A longer
+retention requirement for one category does not authorize retaining
+unrelated sensitive attachments, credentials, or customer content.
+Information that is genuinely anonymous may be handled outside
+personal-data requirements where lawful; pseudonymized or coded
+information remains subject to this policy when re-identification is
+reasonably possible.
+
+Applicable preservation obligations and legal requirements override
+routine deletion. Customer instructions and contracts govern data
+handled on a customer\textquotesingle s behalf, subject to law. Legal
+must resolve conflicting obligations rather than automatically selecting
+the longest period. Categories without an approved schedule must be
+assessed before continued processing; newly introduced regulated data
+requires a category-specific review.
+
+\clearpage
+\Needspace{5\baselineskip}

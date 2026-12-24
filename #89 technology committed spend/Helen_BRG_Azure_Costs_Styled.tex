@@ -1,0 +1,117 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage{iftex}
+\ifPDFTeX\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\else\usepackage{fontspec}\setmainfont{DejaVu Serif}\fi
+\usepackage[margin=1in]{geometry}
+\usepackage{longtable,booktabs,array,ragged2e,graphicx,pdflscape}
+\usepackage{fancyhdr,setspace,titlesec,tocloft,needspace,hyperref,microtype}
+\hypersetup{hidelinks}
+\setcounter{secnumdepth}{2}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.7em}\setstretch{1.12}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection}{1em}{}
+\titlespacing*{\section}{0pt}{2.2ex plus 1ex minus .2ex}{1.1ex}
+\titlespacing*{\subsection}{0pt}{1.8ex plus .6ex minus .2ex}{.8ex}
+\renewcommand{\arraystretch}{1.32}\setlength{\tabcolsep}{5pt}
+\pagestyle{fancy}\fancyhf{}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0pt}\renewcommand{\footrulewidth}{0pt}\setlength{\headheight}{14pt}
+\renewcommand{\contentsname}{Table of Contents}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{0.65em}\setlength{\cftbeforesubsecskip}{0.22em}\renewcommand{\cftdotsep}{1.5}
+\begin{document}
+\thispagestyle{empty}
+\begin{center}
+\vspace*{0.35in}
+{\Large\bfseries Helen Now, LLC\par}
+\vspace{0.55in}
+{\Huge\bfseries Helen \& BRG Azure Costs by Month\par}
+\vspace{0.35in}
+{\large Cost Analysis Report -- Version 1.0\par}
+\vspace{0.35in}
+{\normalsize October 9, 2026\par}
+\end{center}
+\vspace{0.45in}
+\noindent\textbf{Report scope}\par
+\noindent Azure Cost Management actual charges across 10 subscriptions billed to HelenNow, LLC, covering April 2022 through September 2026. Amounts are expressed in U.S. dollars. The 2026 figures are year-to-date through September.
+\vspace{0.2in}
+\begin{center}
+\begin{tabular}{@{}p{2.05in}p{3.65in}@{}}
+\textbf{Prepared by} & Mahmoud Bdeir \\[4pt]
+\textbf{Billing entity} & HelenNow, LLC \\[4pt]
+\textbf{Reporting period} & April 2022--September 2026 \\[4pt]
+\textbf{Subscriptions covered} & 10 \\[4pt]
+\textbf{Source} & Azure Cost Management (Actual Cost) \\
+\end{tabular}
+\end{center}
+\vfill\clearpage
+\section*{Document Revision History}\addcontentsline{toc}{section}{Document Revision History}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{0.8in}p{1.2in}p{1.5in}p{2.7in}@{}}
+\hline
+\textbf{Version} & \textbf{Date} & \textbf{Author} & \textbf{Description} \\
+\hline
+1.0 & October 9, 2026 & Mahmoud Bdeir & Initial cost report formatted for management review. \\
+\hline
+\end{tabular}
+\clearpage
+\tableofcontents\clearpage
+\Needspace{5\baselineskip}
+\section{Executive Summary}
+Helen incurred a total of \textbf{\$153,485} in Azure costs from April 2022 (the first recorded charge) through September 2026.
+\begin{itemize}
+\item \textbf{Total Azure costs:} \$153,485
+\item \textbf{Average monthly cost:} \$2,842
+\item \textbf{September 2026 cost:} \$5,740
+\item \textbf{Reporting period:} 54 months
+\item \textbf{Subscriptions covered:} 10
+\end{itemize}
+The report covers all 10 Azure subscriptions billed to HelenNow, LLC.
+
+The monthly average is calculated across the 54 months from April 2022 through September 2026.
+\clearpage
+\begin{landscape}
+\section{Azure Costs by Service Category}
+All amounts are in USD. The 2026 column covers January through September only.
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.48}
+\setlength{\tabcolsep}{3.4pt}
+\begin{longtable}{@{}>{\RaggedRight\arraybackslash}p{1.62in}*{7}{>{\RaggedLeft\arraybackslash}p{0.95in}}@{}}
+\toprule
+\textbf{Service Category} & \textbf{2022} & \textbf{2023} & \textbf{2024} & \textbf{2025} & \textbf{2026\newline Jan--Sep} & \textbf{Total} & \textbf{Monthly\newline Average} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Service Category} & \textbf{2022} & \textbf{2023} & \textbf{2024} & \textbf{2025} & \textbf{2026\newline Jan--Sep} & \textbf{Total} & \textbf{Monthly\newline Average} \\
+\midrule
+\endhead
+\bottomrule\endfoot
+SQL databases & \$276 & \$3,335 & \$17,560 & \$35,846 & \$40,207 & \$97,223 & \$1,800 \\
+Marketplace (MediaKind, SendGrid) & \$0 & \$0 & \$538 & \$4,604 & \$13,899 & \$19,041 & \$353 \\
+Virtual machines & \$2 & \$305 & \$53 & \$3,300 & \$2,542 & \$6,203 & \$115 \\
+API Management & \$0 & \$1,027 & \$1,770 & \$1,766 & \$1,321 & \$5,884 & \$109 \\
+Storage & \$153 & \$385 & \$622 & \$1,368 & \$1,332 & \$3,860 & \$71 \\
+Log Analytics & \$0 & \$127 & \$1,267 & \$1,471 & \$845 & \$3,710 & \$69 \\
+Functions & \$0 & \$0 & \$29 & \$1,637 & \$1,686 & \$3,352 & \$62 \\
+Container Instances & \$0 & \$0 & \$619 & \$1,547 & \$925 & \$3,092 & \$57 \\
+SignalR & \$261 & \$728 & \$732 & \$730 & \$546 & \$2,997 & \$56 \\
+App Service & \$13 & \$158 & \$306 & \$878 & \$383 & \$1,738 & \$32 \\
+VPN gateway & \$0 & \$0 & \$0 & \$257 & \$1,419 & \$1,676 & \$31 \\
+Virtual network & \$0 & \$39 & \$90 & \$263 & \$877 & \$1,269 & \$23 \\
+Redis Cache & \$20 & \$237 & \$386 & \$310 & \$144 & \$1,098 & \$20 \\
+Azure Monitor & \$0 & \$0 & \$54 & \$237 & \$165 & \$455 & \$8 \\
+Other & \$7 & \$70 & \$113 & \$431 & \$1,266 & \$1,887 & \$35 \\
+\midrule
+\textbf{Total} & \textbf{\$732} & \textbf{\$6,411} & \textbf{\$24,139} & \textbf{\$54,645} & \textbf{\$67,558} & \textbf{\$153,485} & \textbf{\$2,842} \\
+\end{longtable}
+\endgroup
+\end{landscape}
+\clearpage
+\Needspace{5\baselineskip}
+\section{Notes}
+\begin{enumerate}
+\item The reporting period begins in April 2022, when the first Azure charge was recorded.
+\item The 2026 figures represent nine months of actual costs, not a full-year projection.
+\item Monthly averages are based on the entire 54-month reporting period, rather than only months in which an individual service incurred charges.
+\item Figures are presented as reported in Azure Cost Management and may contain minor rounding differences between individual categories and totals.
+\end{enumerate}
+\textbf{Data Source:} Microsoft Azure Cost Management, Actual Cost, covering 10 subscriptions billed to HelenNow, LLC.
+\end{document}

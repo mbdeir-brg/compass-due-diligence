@@ -1,0 +1,13 @@
+\section{Data Flow and BAA Applicability}\label{data-flow-and-baa-applicability}
+\subsection{Executive Request-Statistics Workflow}
+The executive initiates a question in ChatGPT. Helen's OpenAI plugin obtains the relevant request statistics from Helen's operational reporting capability. ChatGPT uses the returned statistics to generate a readable response, including summaries, comparisons, or explanations responsive to the executive's question.
+
+The information made available to the AI provider is described as \textbf{request statistics, not patient-level data}. This distinction is material: the analysis concerns operational activity and performance, not the identity, diagnosis, treatment, or medical record of an individual patient.
+
+\subsection{When a BAA Would Be Required}
+Under HIPAA, a BAA is generally required when a business associate engages a subcontractor to create, receive, maintain, or transmit PHI on its behalf, subject to the applicable legal relationships and exceptions. A BAA is not required solely because a service uses AI; the relevant issue is whether the provider handles PHI in a covered role.
+
+For Helen's described executive-statistics workflow, the stated absence of patient data and PHI sent to the AI provider is the basis for treating an AI-specific BAA as inapplicable. This does not replace the need to assess BAAs for other vendors or services that may process PHI.
+
+\subsection{Important Data Boundary}
+Statistical data should be evaluated for whether it could identify a patient in context. Small-cell counts, unusually specific combinations of attributes, free-text fields, or identifiers can sometimes reveal individual information even when names are absent. The plugin's actual outputs, access permissions, and any data returned to ChatGPT should therefore be checked to confirm the asserted no-PHI boundary.

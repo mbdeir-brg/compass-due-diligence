@@ -1,0 +1,126 @@
+\section{Proposed Retention
+Schedule}\label{proposed-retention-schedule}
+
+\textbf{All periods in this section are proposed, unapproved, and
+unverified against Helen\textquotesingle s current technical
+configurations and contractual obligations.} Record owners and Legal
+must validate the periods and document their justification before
+adoption. A blank or pending period is not authorization for indefinite
+retention.
+
+A retention period starts at the trigger stated for the category. Unless
+a row specifies another deadline, eligible data must be disposed of
+within 30 calendar days after expiration; this execution window does not
+authorize ordinary use of expired records. Active legal holds, binding
+obligations, and documented approved exceptions may delay disposal.
+Recovery backups are governed by their separate expiry and restoration
+controls.
+
+\begin{longtable}[]{@{}p{0.23\linewidth}p{0.18\linewidth}p{0.53\linewidth}@{}}
+\toprule\noalign{}
+Record Category & Proposed Owner & Proposed Retention Period, Trigger,
+and Requirements \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Tenant Service Request and Operational Data}
+& Engineering and Customer Operations
+& \textbf{OLTP databases:} Retain only the most recent 30 days of operational data.
+
+\textbf{OLAP databases:} Retain all historical records indefinitely.
+
+\textbf{Data lakes:} Retain all historical records indefinitely.
+
+These retention periods reflect current data storage practices. Upon
+contract termination or an authorized deletion instruction, arrange
+agreed return or export and delete eligible tenant data from applicable
+systems within 30 days, subject to documented legal, contractual,
+and other continuing obligations. \\
+\textbf{Patient Identifiers and Request Associations} & Engineering and
+Customer Operations & Helen uses system-generated identifiers to link
+patient-associated service requests. Retain identifiers and associations
+for the period applicable to the related operational records; evaluate
+whether the data is PHI or otherwise regulated in its actual context. \\
+\textbf{Customer Organization and Contact Information} & Customer
+Operations & Retain organization profiles and business contacts during
+the customer relationship; delete eligible information within 30 days
+after closure or termination, subject to separately scheduled business
+records. Review inactive accounts annually. \\
+\textbf{Application User Accounts and Profiles} & Engineering and
+Customer Operations & Retain active account information while access is
+authorized. Deactivate access promptly when no longer required; preserve
+only identity references needed for traceability of requests created,
+assigned, or serviced by the user, for the retention period of the
+associated records. Remove unnecessary credentials, permissions, and
+profile fields according to the applicable schedule. \\
+\textbf{Support Tickets and Correspondence} & Customer Operations & 24
+months after ticket closure. Remove unnecessary sensitive attachments
+sooner; separately preserve records subject to claims or holds. \\
+\textbf{Raw Product Analytics} & Engineering & 90 days from collection.
+Collect only necessary usage and performance information; minimize
+identifiers and sensitive tenant content. \\
+\textbf{Routine Application Logs} & Engineering & 90 days from
+collection. Retain troubleshooting and diagnostic events; exclude
+secrets and unnecessary sensitive content. Records serving as security
+or audit evidence follow the applicable longer category. \\
+\textbf{Security, Authentication, and Administrative Audit Logs} &
+Security or IT & 12 months from event date; relevant incident evidence
+follows the incident schedule or a hold. Validate against customer
+security requirements. \\
+\textbf{Routine Email and Internal Chat} & IT and Business Owners & 24
+months from message date. Preserve substantive business records under
+their own categories. Implement through validated Microsoft 365 and
+other collaboration-system retention settings, accounting for
+preservation holds. \\
+\textbf{Temporary Exports and Production-Derived Test Data} &
+Engineering and Business Owners & Delete within 30 days of creation or
+when the task ends, whichever is earlier. Prefer synthetic data;
+production-derived test data requires authorization and appropriate
+safeguards. \\
+\textbf{Security Incident Files} & Security and Legal & 3 years after
+incident closure, subject to verified legal, insurance, contractual, or
+preservation obligations. Minimize personal information. \\
+\textbf{Privacy Requests, Deletion Evidence, and Exception Approvals} &
+Policy Owner & 3 years after the relevant request closes, disposal is
+verified, or exception expires, respectively. Retain minimal evidence
+without reproducing deleted content. \\
+\textbf{Recovery Backups} & IT and Engineering & Proposed maximum 90
+days from creation for routine recovery backups. Validate all backup,
+snapshot, point-in-time recovery, and provider-managed copies;
+exceptions and legal preservation are separately controlled. \\
+\textbf{Employee and Contractor Records} & Management / HR and Legal &
+\textbf{Pending legal and contractual validation.} Define separate
+triggers and periods for personnel files, agreements, compensation, and
+related records before approval. \\
+\textbf{Financial, Accounting, and Tax Records} & Finance and Legal &
+\textbf{Pending legal validation.} Define jurisdiction-specific periods
+and triggers for invoices, payments, ledgers, and tax records. \\
+\textbf{Corporate and Governance Records} & Management and Legal &
+\textbf{Pending legal validation.} Identify records requiring long-term
+or permanent retention, including governance approvals and entity
+records. \\
+\textbf{Customer Contracts and Agreements} & Management and Legal &
+\textbf{Pending contractual and legal validation.} Define retention
+after termination or expiry, including amendments and statements of
+work. \\
+\textbf{Vendor and Subcontractor Agreements} & Management and Legal &
+\textbf{Pending contractual and legal validation.} Define periods
+following agreement termination and final settlement. \\
+\textbf{Software Development and Engineering Records} & Engineering &
+\textbf{Pending operational and legal validation.} Classify source code,
+release artifacts, deployment history, work items, and engineering
+evidence separately from transient logs. \\
+\textbf{Intellectual Property and Patent Records} & Management and Legal
+& \textbf{Pending legal validation.} Determine appropriate long-term
+preservation of patent, invention, ownership, and related
+intellectual-property records. \\
+\end{longtable}
+
+The categories marked \textbf{Pending} must receive approved periods,
+triggers, and owners in the retention register before this schedule can
+be considered complete. This table does not assert that any proposed
+retention duration is already configured or enforced.
+
+\clearpage
+\Needspace{5\baselineskip}

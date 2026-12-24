@@ -1,0 +1,1 @@
+I worked on a Markdown document until it was completed. I then went to Overleaf, hosted on my personal computer, and imported the Markdown, which brought it in as a good LaTeX document. I told it to use the header that assigns styles, and I pasted it into the LaTeX document. 

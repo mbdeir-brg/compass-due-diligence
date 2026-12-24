@@ -1,0 +1,31 @@
+\section{Backups and Recovery}\label{backups-and-recovery}
+
+Recovery backups are for business continuity and recovery, not
+indefinite archives. Under this proposal, routine backups must be
+encrypted, access-controlled, logged where appropriate, and expired
+within \textbf{90 days of creation}, subject to validated legal and
+contractual exceptions. Engineering and IT must verify actual schedules
+and capabilities for database backups, snapshots, point-in-time
+recovery, and provider-managed copies before claiming compliance.
+
+Backup and restoration procedures must preserve tenant isolation,
+including when shared recovery infrastructure is involved. When targeted
+deletion within an immutable or otherwise non-editable backup is
+technically unavailable, eligible deleted data may remain only until
+scheduled expiry, with restricted access and documented limitations,
+expiry dates, and safeguards. The permissibility of delayed expiry must
+be validated against applicable obligations.
+
+Before a restored environment returns to ordinary use, Engineering and
+IT must reapply relevant deletion instructions, expired-record rules,
+and tenant-specific requirements. Maintain a minimal deletion ledger for
+at least as long as recoverable copies could reintroduce deleted
+records. Test this process in documented recovery exercises \textbf{at
+least annually} under the proposed oversight schedule.
+
+Legal preservation copies must be controlled separately from routine
+recovery backups, restricted to their authorized purpose, and disposed
+of after formal hold release when no other obligation remains.
+
+\clearpage
+\Needspace{5\baselineskip}

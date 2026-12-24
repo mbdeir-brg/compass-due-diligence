@@ -1,0 +1,1 @@
+Helen Now, LLC uses Microsoft Office 365 (Microsoft 365) as its email platform. The service is cloud-hosted by Microsoft and is not deployed on-premises.

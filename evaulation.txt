@@ -1,0 +1,15 @@
+Yes, Wall Street investors evaluating the diligence documents will note several critical red flags and governance disclaimers:
+
+* **Unadopted AI Governance Policy**: The comprehensive "Artificial Intelligence and Operational Intelligence Governance Policy" is explicitly marked as **not approved, adopted, or in effect** (proposed only). It does not represent active operational controls.
+
+
+* **Unaligned Cybersecurity Posture**: Helen **has not yet formally assessed** its alignment with a major cybersecurity framework. References to NIST CSF 2.0 and CIS Controls IG1 are proposed targets rather than implemented, audited standards.
+
+
+* **Pending Management & Legal Status**: Multiple core investor diligence responses (covering cybersecurity, AI decision-making, and third-party AI subprocessors) are marked as **proposed and pending management/legal review**, meaning they are prospective statements rather than certified operational facts.
+
+
+* **Security Pipeline Gaps**: Automated Dynamic Application Security Testing (DAST) is not scheduled until Q1 2027, and Software Component Analysis (SCA) via GitHub Dependabot remains **proposed and unverified**.
+
+
+* **De-Identification Limitations**: Current R&D model training datasets use numerical identifiers instead of names, but management explicitly cautions that this **does not establish full legal de-identification** under privacy standards.
