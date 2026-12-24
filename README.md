@@ -8,7 +8,7 @@
 - Create a program to send inserts.
 6. Product Roadmap 
 
-- The website is Deal Room.
+- The website is [Deal Room](https://9scwvwdn.dealroom.net/account/auth/?redirect=9scwvwdn.dealroom.net/rooms/project-tbd-1/documents/6080061/view/) available on Microsoft Edge Dinosaur. 
 - The email they were using is mbdeir@helennow.com.
 - The name of the project is Mears.
 - 
